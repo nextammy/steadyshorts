@@ -1,0 +1,19 @@
+{
+  "name": "steadyshorts",
+  "version": "0.1.0",
+  "description": "An agent skill that turns long talking videos into steady vertical shorts with captions, on your own machine.",
+  "author": {
+    "name": "nextammy",
+    "url": "https://github.com/nextammy"
+  },
+  "homepage": "https://github.com/nextammy/steadyshorts",
+  "repository": "https://github.com/nextammy/steadyshorts",
+  "license": "MIT",
+  "keywords": [
+    "shorts",
+    "reels",
+    "video",
+    "podcast",
+    "captions"
+  ]
+}

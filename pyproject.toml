@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "steadyshorts"
+version = "0.1.0"
+description = "Turn long talking videos into steady vertical shorts with captions you can fix. Free, offline, no account."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "nextammy" }]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.21",
+    "opencv-python-headless>=4.5.4,<5",
+]
+keywords = ["shorts", "reels", "tiktok", "video-clipping", "podcast", "auto-reframe", "captions", "whisper", "ffmpeg", "opus-clip-alternative", "youtube", "agent-skill", "claude-code"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video :: Conversion",
+]
+
+[project.optional-dependencies]
+whisper = ["faster-whisper>=1.0"]
+youtube = ["yt-dlp"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/nextammy/steadyshorts"
+Source = "https://github.com/nextammy/steadyshorts"
+Issues = "https://github.com/nextammy/steadyshorts/issues"
+
+[project.scripts]
+steadyshorts = "steadyshorts.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,14 @@
+{
+  "name": "steadyshorts",
+  "owner": {
+    "name": "nextammy",
+    "url": "https://github.com/nextammy"
+  },
+  "plugins": [
+    {
+      "name": "steadyshorts",
+      "source": "./",
+      "description": "An agent skill that turns long talking videos into steady vertical shorts with captions, on your own machine."
+    }
+  ]
+}
