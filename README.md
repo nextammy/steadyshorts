@@ -79,6 +79,7 @@ Other ways to start:
 steadyshorts plan podcast.mp4 -n 10          # pick and explain, no video yet
 steadyshorts podcast.mp4 --clip 12:05-12:48 --clip 31:10-31:55   # your own ranges
 steadyshorts podcast.mp4 --transcript podcast.srt                # skip speech to text
+steadyshorts lesson.mp4 --layout fit         # screen recordings: whole frame, no crop
 ```
 
 ### From a YouTube link
@@ -94,8 +95,6 @@ steadyshorts plan "https://youtu.be/VIDEO_ID" --download-dir ~/Videos
 ```
 
 steadyshorts hands the link to yt-dlp, which saves the video (up to 1080p) in `./downloads/`, then clips it like any other file. Running the same link again reuses the saved file. Playlists are refused, one video at a time. Any site yt-dlp supports works the same way, under the same rule.
-steadyshorts lesson.mp4 --layout fit         # screen recordings: whole frame, no crop
-```
 
 ## Use it with your coding agent
 
